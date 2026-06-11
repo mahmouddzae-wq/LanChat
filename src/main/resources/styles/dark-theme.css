@@ -1,0 +1,310 @@
+/* ═══════════════════════════════════════════════════════════════
+   LanChat Dark Theme  —  JavaFX CSS
+   Discord-inspired dark industrial aesthetic
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Root variables ─────────────────────────────────────────── */
+.root {
+    -fx-font-family: 'Segoe UI', 'Ubuntu', 'Helvetica Neue', sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #1e1f22;
+
+    /* Color palette */
+    -color-bg-dark:     #1e1f22;
+    -color-bg-medium:   #2b2d31;
+    -color-bg-light:    #313338;
+    -color-accent:      #5865f2;
+    -color-accent-dim:  #4752c4;
+    -color-text:        #f2f3f5;
+    -color-muted:       #80848e;
+    -color-border:      #3d3f45;
+    -color-online:      #23a55a;
+    -color-error:       #f23f43;
+    -color-warning:     #f0b232;
+    -color-dm:          #eb459e;
+}
+
+/* ── ScrollPane & ScrollBar ─────────────────────────────────── */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-padding: 2;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #4e5058;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #6d6f78;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+/* ── ListView ───────────────────────────────────────────────── */
+.list-view {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-border-color: transparent;
+}
+
+.list-cell:selected {
+    -fx-background-color: #404249;
+}
+
+.list-cell:hover:!selected {
+    -fx-background-color: #35373c;
+}
+
+/* ── TextField ──────────────────────────────────────────────── */
+.text-field {
+    -fx-background-color: #1e1f22;
+    -fx-text-fill: #f2f3f5;
+    -fx-prompt-text-fill: #4e5058;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #3d3f45;
+    -fx-border-width: 1;
+    -fx-padding: 10 12 10 12;
+}
+
+.text-field:focused {
+    -fx-border-color: #5865f2;
+    -fx-border-width: 2;
+}
+
+/* ── TextArea ───────────────────────────────────────────────── */
+.text-area {
+    -fx-background-color: #383a40;
+    -fx-text-fill: #f2f3f5;
+    -fx-prompt-text-fill: #80848e;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: transparent;
+}
+
+.text-area:focused {
+    -fx-border-color: transparent;
+}
+
+.text-area .content {
+    -fx-background-color: transparent;
+    -fx-padding: 8 12 8 12;
+}
+
+/* ── Button ─────────────────────────────────────────────────── */
+.button {
+    -fx-background-color: #4e5058;
+    -fx-text-fill: #f2f3f5;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.button:hover {
+    -fx-background-color: #6d6f78;
+}
+
+.button:pressed {
+    -fx-background-color: #404249;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* ── RadioButton ─────────────────────────────────────────────── */
+.radio-button {
+    -fx-text-fill: #b5bac1;
+}
+
+.radio-button .radio {
+    -fx-background-color: #1e1f22;
+    -fx-border-color: #4e5058;
+    -fx-border-width: 2;
+    -fx-border-radius: 50%;
+    -fx-background-radius: 50%;
+}
+
+.radio-button:selected .radio {
+    -fx-background-color: #5865f2;
+    -fx-border-color: #5865f2;
+}
+
+.radio-button:selected .dot {
+    -fx-background-color: white;
+    -fx-background-radius: 50%;
+}
+
+/* ── Separator ──────────────────────────────────────────────── */
+.separator .line {
+    -fx-background-color: #3d3f45;
+    -fx-border-color: #3d3f45;
+}
+
+/* ── Tooltip ─────────────────────────────────────────────────── */
+.tooltip {
+    -fx-background-color: #111214;
+    -fx-text-fill: #f2f3f5;
+    -fx-background-radius: 6;
+    -fx-font-size: 12px;
+    -fx-padding: 6 10 6 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 8, 0, 0, 2);
+}
+
+/* ── Alert / Dialog ──────────────────────────────────────────── */
+.alert {
+    -fx-background-color: #2b2d31;
+}
+
+.dialog-pane {
+    -fx-background-color: #2b2d31;
+    -fx-border-color: #3d3f45;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #232428;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.dialog-pane .content {
+    -fx-text-fill: #b5bac1;
+}
+
+.dialog-pane .button-bar {
+    -fx-background-color: #232428;
+    -fx-border-color: #3d3f45;
+    -fx-border-width: 1 0 0 0;
+}
+
+/* ── ContextMenu ─────────────────────────────────────────────── */
+.context-menu {
+    -fx-background-color: #111214;
+    -fx-border-color: #3d3f45;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 4;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 16, 0, 0, 4);
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+    -fx-padding: 6 12 6 12;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.menu-item:focused {
+    -fx-background-color: #5865f2;
+}
+
+.menu-item .label {
+    -fx-text-fill: #f2f3f5;
+    -fx-font-size: 13px;
+}
+
+/* ── CheckBox ────────────────────────────────────────────────── */
+.check-box .box {
+    -fx-background-color: #1e1f22;
+    -fx-border-color: #4e5058;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-border-width: 2;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #5865f2;
+    -fx-border-color: #5865f2;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+/* ── ProgressBar ─────────────────────────────────────────────── */
+.progress-bar {
+    -fx-background-color: #383a40;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-padding: 3;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #5865f2;
+    -fx-background-radius: 3;
+    -fx-background-insets: 0;
+}
+
+.progress-bar .track {
+    -fx-background-color: #383a40;
+    -fx-background-radius: 4;
+}
+
+/* ── Tab styling (if used) ───────────────────────────────────── */
+.tab-pane {
+    -fx-background-color: #1e1f22;
+    -fx-tab-min-height: 36px;
+}
+
+.tab {
+    -fx-background-color: #2b2d31;
+    -fx-border-color: transparent;
+}
+
+.tab:selected {
+    -fx-background-color: #313338;
+}
+
+.tab .tab-label {
+    -fx-text-fill: #80848e;
+}
+
+.tab:selected .tab-label {
+    -fx-text-fill: #f2f3f5;
+}
+
+.tab-header-area {
+    -fx-background-color: #1e1f22;
+    -fx-padding: 0;
+}
+
+/* ── Animations (transitions) ────────────────────────────────── */
+.button,
+.radio-button,
+.check-box,
+.list-cell {
+    -fx-transition: -fx-background-color 100ms ease-in-out;
+}
